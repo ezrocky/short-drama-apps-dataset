@@ -9,7 +9,7 @@ Published by [Vertical Drama Reviews](https://verticaldramareviews.com). Dataset
 - Also on Hugging Face: https://huggingface.co/datasets/verticaldramareviews/short-drama-apps-dataset
 - Zenodo (DOI for every monthly release): https://doi.org/10.5281/zenodo.24092219
 
-Last updated: 2026-11-16. Apps: 25.
+Last updated: 2026-11-23. Apps: 25.
 
 ## Files
 
@@ -79,7 +79,7 @@ Vertical Drama Reviews (2026). Short Drama Apps Dataset [Data set]. https://vert
   title        = {Short Drama Apps Dataset},
   year         = {2026},
   howpublished = {\url{https://verticaldramareviews.com/data}},
-  note         = {Version of 2026-11-16. Licensed under CC BY 4.0},
+  note         = {Version of 2026-11-23. Licensed under CC BY 4.0},
 }
 ```
 
