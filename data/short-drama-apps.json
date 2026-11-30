@@ -7,7 +7,7 @@
     "name": "Creative Commons Attribution 4.0 International",
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "dateModified": "2026-11-23",
+  "dateModified": "2026-11-30",
   "fields": [
     {
       "name": "slug",
@@ -192,9 +192,9 @@
       "google_play_rating": 4.74,
       "google_play_ratings_count": 2056958,
       "google_play_installs": 100000000,
-      "price_from_usd": 4.99,
-      "iap_price_min_usd": 4.99,
-      "iap_price_max_usd": 119.99,
+      "price_from_usd": 2.99,
+      "iap_price_min_usd": 2.99,
+      "iap_price_max_usd": 36.99,
       "subscription_seen_in_app_store_top_iaps": null,
       "review_sample_size": 300,
       "review_period_start": "2026-08-15",
@@ -206,7 +206,7 @@
       "praise_share_content": 0.137,
       "data_based_score": 7.6,
       "score_rank": 1,
-      "checked_at": "2026-11-23"
+      "checked_at": "2026-11-30"
     },
     {
       "slug": "pinedrama",
@@ -217,9 +217,9 @@
         "Android"
       ],
       "app_store_rating": 4.88,
-      "app_store_ratings_count": 198107,
-      "google_play_rating": 4.65,
-      "google_play_ratings_count": 529957,
+      "app_store_ratings_count": 224340,
+      "google_play_rating": 4.64,
+      "google_play_ratings_count": 547520,
       "google_play_installs": 50000000,
       "price_from_usd": 2.99,
       "iap_price_min_usd": null,
@@ -235,7 +235,7 @@
       "praise_share_content": 0.347,
       "data_based_score": 7.4,
       "score_rank": 2,
-      "checked_at": "2026-11-23"
+      "checked_at": "2026-11-30"
     },
     {
       "slug": "flextv",
@@ -264,7 +264,7 @@
       "praise_share_content": 0.039,
       "data_based_score": 7.3,
       "score_rank": 3,
-      "checked_at": "2026-11-09"
+      "checked_at": "2026-11-30"
     },
     {
       "slug": "netshort",
@@ -275,9 +275,9 @@
         "Android"
       ],
       "app_store_rating": 4.75,
-      "app_store_ratings_count": 248220,
-      "google_play_rating": 4.58,
-      "google_play_ratings_count": 2226576,
+      "app_store_ratings_count": 265873,
+      "google_play_rating": 4.59,
+      "google_play_ratings_count": 2289382,
       "google_play_installs": 100000000,
       "price_from_usd": 5.99,
       "iap_price_min_usd": 5.99,
@@ -293,7 +293,7 @@
       "praise_share_content": 0.083,
       "data_based_score": 7.2,
       "score_rank": 4,
-      "checked_at": "2026-11-23"
+      "checked_at": "2026-11-30"
     },
     {
       "slug": "goodshort",
@@ -322,7 +322,7 @@
       "praise_share_content": 0.097,
       "data_based_score": 7.1,
       "score_rank": 5,
-      "checked_at": "2026-11-23"
+      "checked_at": "2026-11-30"
     },
     {
       "slug": "moboshort",
@@ -380,7 +380,7 @@
       "praise_share_content": 0.023,
       "data_based_score": 7,
       "score_rank": 7,
-      "checked_at": "2026-11-23"
+      "checked_at": "2026-11-30"
     },
     {
       "slug": "shortmax",
@@ -409,7 +409,7 @@
       "praise_share_content": 0.067,
       "data_based_score": 6.9,
       "score_rank": 8,
-      "checked_at": "2026-11-23"
+      "checked_at": "2026-11-30"
     },
     {
       "slug": "blinkdrama",
@@ -419,10 +419,10 @@
         "iOS",
         "Android"
       ],
-      "app_store_rating": 4.82,
-      "app_store_ratings_count": 35201,
-      "google_play_rating": 4.55,
-      "google_play_ratings_count": 576575,
+      "app_store_rating": 4.81,
+      "app_store_ratings_count": 35289,
+      "google_play_rating": 4.58,
+      "google_play_ratings_count": 613974,
       "google_play_installs": 10000000,
       "price_from_usd": 3.49,
       "iap_price_min_usd": 3.49,
@@ -438,7 +438,7 @@
       "praise_share_content": 0.04,
       "data_based_score": 6.8,
       "score_rank": 9,
-      "checked_at": "2026-11-23"
+      "checked_at": "2026-11-30"
     },
     {
       "slug": "dramawave",
@@ -449,12 +449,12 @@
         "Android"
       ],
       "app_store_rating": 4.86,
-      "app_store_ratings_count": 213572,
-      "google_play_rating": 4.56,
-      "google_play_ratings_count": 899664,
+      "app_store_ratings_count": 217189,
+      "google_play_rating": 4.55,
+      "google_play_ratings_count": 910097,
       "google_play_installs": 100000000,
-      "price_from_usd": 2.99,
-      "iap_price_min_usd": 2.99,
+      "price_from_usd": 6.99,
+      "iap_price_min_usd": 6.99,
       "iap_price_max_usd": 36.99,
       "subscription_seen_in_app_store_top_iaps": null,
       "review_sample_size": 300,
@@ -467,7 +467,7 @@
       "praise_share_content": 0.06,
       "data_based_score": 6.8,
       "score_rank": 10,
-      "checked_at": "2026-11-23"
+      "checked_at": "2026-11-30"
     },
     {
       "slug": "honeyreels",
@@ -525,7 +525,7 @@
       "praise_share_content": 0.117,
       "data_based_score": 6.8,
       "score_rank": 12,
-      "checked_at": "2026-11-23"
+      "checked_at": "2026-11-30"
     },
     {
       "slug": "vibeshort",
@@ -554,7 +554,7 @@
       "praise_share_content": 0.133,
       "data_based_score": 6.6,
       "score_rank": 13,
-      "checked_at": "2026-11-23"
+      "checked_at": "2026-11-30"
     },
     {
       "slug": "idrama",
@@ -583,7 +583,7 @@
       "praise_share_content": 0.07,
       "data_based_score": 6.4,
       "score_rank": 14,
-      "checked_at": "2026-11-23"
+      "checked_at": "2026-11-30"
     },
     {
       "slug": "moboreels",
@@ -641,7 +641,7 @@
       "praise_share_content": 0.213,
       "data_based_score": 6.3,
       "score_rank": 16,
-      "checked_at": "2026-11-23"
+      "checked_at": "2026-11-30"
     },
     {
       "slug": "flickreels",
@@ -651,10 +651,10 @@
         "iOS",
         "Android"
       ],
-      "app_store_rating": 4.77,
-      "app_store_ratings_count": 110141,
-      "google_play_rating": 4.51,
-      "google_play_ratings_count": 816256,
+      "app_store_rating": 4.76,
+      "app_store_ratings_count": 114374,
+      "google_play_rating": 4.52,
+      "google_play_ratings_count": 869458,
       "google_play_installs": 10000000,
       "price_from_usd": 4.99,
       "iap_price_min_usd": 4.99,
@@ -670,36 +670,7 @@
       "praise_share_content": 0.147,
       "data_based_score": 6.3,
       "score_rank": 17,
-      "checked_at": "2026-11-23"
-    },
-    {
-      "slug": "kalostv",
-      "name": "Kalos TV",
-      "developer": "Storyverse Co., Limited",
-      "platforms": [
-        "iOS",
-        "Android"
-      ],
-      "app_store_rating": 4.54,
-      "app_store_ratings_count": 13389,
-      "google_play_rating": 4.28,
-      "google_play_ratings_count": 55593,
-      "google_play_installs": 5000000,
-      "price_from_usd": 6.99,
-      "iap_price_min_usd": 6.99,
-      "iap_price_max_usd": 29.99,
-      "subscription_seen_in_app_store_top_iaps": null,
-      "review_sample_size": 300,
-      "review_period_start": "2025-11-08",
-      "review_period_end": "2026-11-06",
-      "complaint_share_billing": 0.057,
-      "complaint_share_ads": 0.277,
-      "complaint_share_paywall": 0.12,
-      "complaint_share_bugs": 0.063,
-      "praise_share_content": 0.207,
-      "data_based_score": 6.2,
-      "score_rank": 18,
-      "checked_at": "2026-11-23"
+      "checked_at": "2026-11-30"
     },
     {
       "slug": "reelshort",
@@ -727,7 +698,7 @@
       "complaint_share_bugs": 0.033,
       "praise_share_content": 0.27,
       "data_based_score": 6.2,
-      "score_rank": 19,
+      "score_rank": 18,
       "checked_at": "2026-11-23"
     },
     {
@@ -756,8 +727,37 @@
       "complaint_share_bugs": 0.037,
       "praise_share_content": 0.087,
       "data_based_score": 6.2,
+      "score_rank": 19,
+      "checked_at": "2026-11-30"
+    },
+    {
+      "slug": "kalostv",
+      "name": "Kalos TV",
+      "developer": "Storyverse Co., Limited",
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "app_store_rating": 4.54,
+      "app_store_ratings_count": 13408,
+      "google_play_rating": 4.24,
+      "google_play_ratings_count": 58231,
+      "google_play_installs": 5000000,
+      "price_from_usd": 6.99,
+      "iap_price_min_usd": 6.99,
+      "iap_price_max_usd": 29.99,
+      "subscription_seen_in_app_store_top_iaps": null,
+      "review_sample_size": 300,
+      "review_period_start": "2025-11-08",
+      "review_period_end": "2026-11-06",
+      "complaint_share_billing": 0.057,
+      "complaint_share_ads": 0.277,
+      "complaint_share_paywall": 0.12,
+      "complaint_share_bugs": 0.063,
+      "praise_share_content": 0.207,
+      "data_based_score": 6.1,
       "score_rank": 20,
-      "checked_at": "2026-11-23"
+      "checked_at": "2026-11-30"
     },
     {
       "slug": "candyjar",
@@ -768,9 +768,9 @@
         "Android"
       ],
       "app_store_rating": 4.75,
-      "app_store_ratings_count": 51216,
-      "google_play_rating": 4.61,
-      "google_play_ratings_count": 52947,
+      "app_store_ratings_count": 53834,
+      "google_play_rating": 4.63,
+      "google_play_ratings_count": 54472,
       "google_play_installs": 5000000,
       "price_from_usd": 1.99,
       "iap_price_min_usd": 1.99,
@@ -786,7 +786,7 @@
       "praise_share_content": 0.21,
       "data_based_score": 6,
       "score_rank": 21,
-      "checked_at": "2026-11-23"
+      "checked_at": "2026-11-30"
     },
     {
       "slug": "flareflow",
@@ -815,7 +815,7 @@
       "praise_share_content": 0.297,
       "data_based_score": 5.9,
       "score_rank": 22,
-      "checked_at": "2026-11-23"
+      "checked_at": "2026-11-30"
     },
     {
       "slug": "playlet",
@@ -844,7 +844,7 @@
       "praise_share_content": 0.063,
       "data_based_score": 5.9,
       "score_rank": 23,
-      "checked_at": "2026-11-23"
+      "checked_at": "2026-11-30"
     },
     {
       "slug": "shortical",
@@ -855,9 +855,9 @@
         "Android"
       ],
       "app_store_rating": 4.69,
-      "app_store_ratings_count": 59461,
-      "google_play_rating": 4.63,
-      "google_play_ratings_count": 127644,
+      "app_store_ratings_count": 59928,
+      "google_play_rating": 4.65,
+      "google_play_ratings_count": 129245,
       "google_play_installs": 1000000,
       "price_from_usd": 0.99,
       "iap_price_min_usd": 0.99,
@@ -873,7 +873,7 @@
       "praise_share_content": 0.127,
       "data_based_score": 5.7,
       "score_rank": 24,
-      "checked_at": "2026-11-23"
+      "checked_at": "2026-11-30"
     },
     {
       "slug": "starshort",
@@ -902,7 +902,7 @@
       "praise_share_content": 0.099,
       "data_based_score": 4.9,
       "score_rank": 25,
-      "checked_at": "2026-11-23"
+      "checked_at": "2026-11-30"
     }
   ]
 }
