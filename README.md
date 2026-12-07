@@ -9,7 +9,7 @@ Published by [Vertical Drama Reviews](https://verticaldramareviews.com). Dataset
 - Also on Hugging Face: https://huggingface.co/datasets/verticaldramareviews/short-drama-apps-dataset
 - Zenodo (DOI for every monthly release): https://doi.org/10.5281/zenodo.24092219
 
-Last updated: 2026-11-30. Apps: 25.
+Last updated: 2026-12-07. Apps: 25.
 
 ## Files
 
@@ -17,6 +17,7 @@ Last updated: 2026-11-30. Apps: 25.
 | --- | --- |
 | [`data/short-drama-apps.csv`](data/short-drama-apps.csv) | Current snapshot, CSV (UTF-8, header row, comma-separated) |
 | [`data/short-drama-apps.json`](data/short-drama-apps.json) | Current snapshot, JSON (same values, plus field definitions) |
+| [`data/history/short-drama-apps-2026-12.csv`](data/history/short-drama-apps-2026-12.csv) | Monthly snapshot for 2026-12 (never changed after it's written) |
 | [`data/history/short-drama-apps-2026-11.csv`](data/history/short-drama-apps-2026-11.csv) | Monthly snapshot for 2026-11 (never changed after it's written) |
 
 The same files are served at https://verticaldramareviews.com/data/short-drama-apps.csv and https://verticaldramareviews.com/data/short-drama-apps.json.
@@ -79,7 +80,7 @@ Vertical Drama Reviews (2026). Short Drama Apps Dataset [Data set]. https://vert
   title        = {Short Drama Apps Dataset},
   year         = {2026},
   howpublished = {\url{https://verticaldramareviews.com/data}},
-  note         = {Version of 2026-11-30. Licensed under CC BY 4.0},
+  note         = {Version of 2026-12-07. Licensed under CC BY 4.0},
 }
 ```
 
