@@ -7,7 +7,7 @@
     "name": "Creative Commons Attribution 4.0 International",
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "dateModified": "2026-12-14",
+  "dateModified": "2026-12-21",
   "fields": [
     {
       "name": "slug",
@@ -192,8 +192,8 @@
       "google_play_rating": 4.74,
       "google_play_ratings_count": 2056958,
       "google_play_installs": 100000000,
-      "price_from_usd": 4.99,
-      "iap_price_min_usd": 4.99,
+      "price_from_usd": 5.99,
+      "iap_price_min_usd": 5.99,
       "iap_price_max_usd": 119.99,
       "subscription_seen_in_app_store_top_iaps": null,
       "review_sample_size": 300,
@@ -206,7 +206,7 @@
       "praise_share_content": 0.137,
       "data_based_score": 7.6,
       "score_rank": 1,
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-21"
     },
     {
       "slug": "pinedrama",
@@ -217,9 +217,9 @@
         "Android"
       ],
       "app_store_rating": 4.89,
-      "app_store_ratings_count": 276438,
+      "app_store_ratings_count": 301665,
       "google_play_rating": 4.58,
-      "google_play_ratings_count": 574135,
+      "google_play_ratings_count": 587195,
       "google_play_installs": 50000000,
       "price_from_usd": 2.99,
       "iap_price_min_usd": null,
@@ -235,7 +235,7 @@
       "praise_share_content": 0.347,
       "data_based_score": 7.4,
       "score_rank": 2,
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-21"
     },
     {
       "slug": "flextv",
@@ -264,7 +264,7 @@
       "praise_share_content": 0.039,
       "data_based_score": 7.3,
       "score_rank": 3,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-21"
     },
     {
       "slug": "netshort",
@@ -293,7 +293,7 @@
       "praise_share_content": 0.083,
       "data_based_score": 7.2,
       "score_rank": 4,
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-21"
     },
     {
       "slug": "goodshort",
@@ -322,7 +322,7 @@
       "praise_share_content": 0.097,
       "data_based_score": 7.1,
       "score_rank": 5,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-21"
     },
     {
       "slug": "moboshort",
@@ -380,7 +380,7 @@
       "praise_share_content": 0.023,
       "data_based_score": 7,
       "score_rank": 7,
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-21"
     },
     {
       "slug": "shortmax",
@@ -391,9 +391,9 @@
         "Android"
       ],
       "app_store_rating": 4.62,
-      "app_store_ratings_count": 181989,
-      "google_play_rating": 4.46,
-      "google_play_ratings_count": 2181224,
+      "app_store_ratings_count": 183538,
+      "google_play_rating": 4.47,
+      "google_play_ratings_count": 2291359,
       "google_play_installs": 100000000,
       "price_from_usd": 3.49,
       "iap_price_min_usd": 3.49,
@@ -409,7 +409,7 @@
       "praise_share_content": 0.067,
       "data_based_score": 6.9,
       "score_rank": 8,
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-21"
     },
     {
       "slug": "blinkdrama",
@@ -426,7 +426,7 @@
       "google_play_installs": 10000000,
       "price_from_usd": 3.49,
       "iap_price_min_usd": 3.49,
-      "iap_price_max_usd": 24.99,
+      "iap_price_max_usd": 19.99,
       "subscription_seen_in_app_store_top_iaps": null,
       "review_sample_size": 300,
       "review_period_start": "2026-10-20",
@@ -438,7 +438,36 @@
       "praise_share_content": 0.04,
       "data_based_score": 6.8,
       "score_rank": 9,
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-21"
+    },
+    {
+      "slug": "dramawave",
+      "name": "DramaWave",
+      "developer": "SKYWORK AI PTE LTD",
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "app_store_rating": 4.86,
+      "app_store_ratings_count": 217189,
+      "google_play_rating": 4.55,
+      "google_play_ratings_count": 910097,
+      "google_play_installs": 100000000,
+      "price_from_usd": 6.99,
+      "iap_price_min_usd": 6.99,
+      "iap_price_max_usd": 36.99,
+      "subscription_seen_in_app_store_top_iaps": null,
+      "review_sample_size": 300,
+      "review_period_start": "2026-10-20",
+      "review_period_end": "2026-11-06",
+      "complaint_share_billing": 0.123,
+      "complaint_share_ads": 0.097,
+      "complaint_share_paywall": 0.077,
+      "complaint_share_bugs": 0.037,
+      "praise_share_content": 0.06,
+      "data_based_score": 6.8,
+      "score_rank": 10,
+      "checked_at": "2026-12-21"
     },
     {
       "slug": "honeyreels",
@@ -466,8 +495,8 @@
       "complaint_share_bugs": 0.026,
       "praise_share_content": 0.153,
       "data_based_score": 6.8,
-      "score_rank": 10,
-      "checked_at": "2026-11-09"
+      "score_rank": 11,
+      "checked_at": "2026-12-21"
     },
     {
       "slug": "mydrama",
@@ -495,37 +524,8 @@
       "complaint_share_bugs": 0.05,
       "praise_share_content": 0.117,
       "data_based_score": 6.8,
-      "score_rank": 11,
-      "checked_at": "2026-12-14"
-    },
-    {
-      "slug": "dramawave",
-      "name": "DramaWave",
-      "developer": "SKYWORK AI PTE LTD",
-      "platforms": [
-        "iOS",
-        "Android"
-      ],
-      "app_store_rating": 4.86,
-      "app_store_ratings_count": 217189,
-      "google_play_rating": 4.55,
-      "google_play_ratings_count": 910097,
-      "google_play_installs": 100000000,
-      "price_from_usd": 6.99,
-      "iap_price_min_usd": 6.99,
-      "iap_price_max_usd": 36.99,
-      "subscription_seen_in_app_store_top_iaps": null,
-      "review_sample_size": 300,
-      "review_period_start": "2026-10-20",
-      "review_period_end": "2026-11-06",
-      "complaint_share_billing": 0.123,
-      "complaint_share_ads": 0.097,
-      "complaint_share_paywall": 0.077,
-      "complaint_share_bugs": 0.037,
-      "praise_share_content": 0.06,
-      "data_based_score": 6.7,
       "score_rank": 12,
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-21"
     },
     {
       "slug": "vibeshort",
@@ -536,13 +536,13 @@
         "Android"
       ],
       "app_store_rating": 4.7,
-      "app_store_ratings_count": 59666,
-      "google_play_rating": 4.54,
-      "google_play_ratings_count": 790756,
+      "app_store_ratings_count": 59982,
+      "google_play_rating": 4.52,
+      "google_play_ratings_count": 835047,
       "google_play_installs": 10000000,
       "price_from_usd": 3.49,
       "iap_price_min_usd": 3.49,
-      "iap_price_max_usd": 19.99,
+      "iap_price_max_usd": 24.99,
       "subscription_seen_in_app_store_top_iaps": null,
       "review_sample_size": 300,
       "review_period_start": "2026-10-23",
@@ -552,9 +552,9 @@
       "complaint_share_paywall": 0.113,
       "complaint_share_bugs": 0.027,
       "praise_share_content": 0.133,
-      "data_based_score": 6.7,
+      "data_based_score": 6.6,
       "score_rank": 13,
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-21"
     },
     {
       "slug": "moboreels",
@@ -598,10 +598,10 @@
       "google_play_rating": 4.7,
       "google_play_ratings_count": 361698,
       "google_play_installs": 10000000,
-      "price_from_usd": 0.49,
-      "iap_price_min_usd": 0.49,
-      "iap_price_max_usd": 99.99,
-      "subscription_seen_in_app_store_top_iaps": null,
+      "price_from_usd": 3.99,
+      "iap_price_min_usd": 3.99,
+      "iap_price_max_usd": 24.99,
+      "subscription_seen_in_app_store_top_iaps": true,
       "review_sample_size": 300,
       "review_period_start": "2026-07-19",
       "review_period_end": "2026-11-06",
@@ -612,7 +612,7 @@
       "praise_share_content": 0.07,
       "data_based_score": 6.4,
       "score_rank": 15,
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-21"
     },
     {
       "slug": "dramabox",
@@ -641,7 +641,7 @@
       "praise_share_content": 0.213,
       "data_based_score": 6.3,
       "score_rank": 16,
-      "checked_at": "2026-12-07"
+      "checked_at": "2026-12-21"
     },
     {
       "slug": "flickreels",
@@ -652,9 +652,9 @@
         "Android"
       ],
       "app_store_rating": 4.76,
-      "app_store_ratings_count": 114374,
-      "google_play_rating": 4.52,
-      "google_play_ratings_count": 869458,
+      "app_store_ratings_count": 119184,
+      "google_play_rating": 4.51,
+      "google_play_ratings_count": 930748,
       "google_play_installs": 10000000,
       "price_from_usd": 4.99,
       "iap_price_min_usd": 4.99,
@@ -670,7 +670,36 @@
       "praise_share_content": 0.147,
       "data_based_score": 6.3,
       "score_rank": 17,
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-21"
+    },
+    {
+      "slug": "kalostv",
+      "name": "Kalos TV",
+      "developer": "Storyverse Co., Limited",
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "app_store_rating": 4.54,
+      "app_store_ratings_count": 13411,
+      "google_play_rating": 4.26,
+      "google_play_ratings_count": 58605,
+      "google_play_installs": 5000000,
+      "price_from_usd": 6.99,
+      "iap_price_min_usd": 6.99,
+      "iap_price_max_usd": 29.99,
+      "subscription_seen_in_app_store_top_iaps": null,
+      "review_sample_size": 300,
+      "review_period_start": "2025-11-08",
+      "review_period_end": "2026-11-06",
+      "complaint_share_billing": 0.057,
+      "complaint_share_ads": 0.277,
+      "complaint_share_paywall": 0.12,
+      "complaint_share_bugs": 0.063,
+      "praise_share_content": 0.207,
+      "data_based_score": 6.2,
+      "score_rank": 18,
+      "checked_at": "2026-12-21"
     },
     {
       "slug": "reelshort",
@@ -687,7 +716,7 @@
       "google_play_installs": 100000000,
       "price_from_usd": 4.99,
       "iap_price_min_usd": 4.99,
-      "iap_price_max_usd": 29.99,
+      "iap_price_max_usd": 24.99,
       "subscription_seen_in_app_store_top_iaps": true,
       "review_sample_size": 300,
       "review_period_start": "2026-10-28",
@@ -698,8 +727,8 @@
       "complaint_share_bugs": 0.033,
       "praise_share_content": 0.27,
       "data_based_score": 6.2,
-      "score_rank": 18,
-      "checked_at": "2026-12-14"
+      "score_rank": 19,
+      "checked_at": "2026-12-21"
     },
     {
       "slug": "stardusttv",
@@ -727,37 +756,8 @@
       "complaint_share_bugs": 0.037,
       "praise_share_content": 0.087,
       "data_based_score": 6.2,
-      "score_rank": 19,
-      "checked_at": "2026-12-14"
-    },
-    {
-      "slug": "kalostv",
-      "name": "Kalos TV",
-      "developer": "Storyverse Co., Limited",
-      "platforms": [
-        "iOS",
-        "Android"
-      ],
-      "app_store_rating": 4.54,
-      "app_store_ratings_count": 13411,
-      "google_play_rating": 4.26,
-      "google_play_ratings_count": 58605,
-      "google_play_installs": 5000000,
-      "price_from_usd": 6.99,
-      "iap_price_min_usd": 6.99,
-      "iap_price_max_usd": 29.99,
-      "subscription_seen_in_app_store_top_iaps": null,
-      "review_sample_size": 300,
-      "review_period_start": "2025-11-08",
-      "review_period_end": "2026-11-06",
-      "complaint_share_billing": 0.057,
-      "complaint_share_ads": 0.277,
-      "complaint_share_paywall": 0.12,
-      "complaint_share_bugs": 0.063,
-      "praise_share_content": 0.207,
-      "data_based_score": 6.1,
       "score_rank": 20,
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-21"
     },
     {
       "slug": "candyjar",
@@ -768,9 +768,9 @@
         "Android"
       ],
       "app_store_rating": 4.75,
-      "app_store_ratings_count": 53834,
-      "google_play_rating": 4.63,
-      "google_play_ratings_count": 54472,
+      "app_store_ratings_count": 56286,
+      "google_play_rating": 4.66,
+      "google_play_ratings_count": 55502,
       "google_play_installs": 5000000,
       "price_from_usd": 1.99,
       "iap_price_min_usd": 1.99,
@@ -786,7 +786,7 @@
       "praise_share_content": 0.21,
       "data_based_score": 6,
       "score_rank": 21,
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-21"
     },
     {
       "slug": "flareflow",
@@ -844,7 +844,7 @@
       "praise_share_content": 0.063,
       "data_based_score": 5.9,
       "score_rank": 23,
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-21"
     },
     {
       "slug": "shortical",
@@ -871,9 +871,9 @@
       "complaint_share_paywall": 0.42,
       "complaint_share_bugs": 0.103,
       "praise_share_content": 0.127,
-      "data_based_score": 5.6,
+      "data_based_score": 5.7,
       "score_rank": 24,
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-21"
     },
     {
       "slug": "starshort",
@@ -902,7 +902,7 @@
       "praise_share_content": 0.099,
       "data_based_score": 4.9,
       "score_rank": 25,
-      "checked_at": "2026-12-14"
+      "checked_at": "2026-12-21"
     }
   ]
 }
